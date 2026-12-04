@@ -6,7 +6,10 @@ A timed quiz with 10 questions on HTML, CSS and JavaScript, with two countdown r
 > 🎥
 
 
-https://github.com/user-attachments/assets/36f83e75-dac1-46ca-a601-6b99fb0880d2
+
+https://github.com/user-attachments/assets/0d047301-9884-4ff8-8d64-76a5d8a7eac5
+
+
 
 
 ---
