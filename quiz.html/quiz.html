@@ -1,1 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <div class="container">
 
+    <div id="startScreen" class="box">
+      <h1>Web Basics Quiz</h1>
+      <button id="startBtn" class="btn">Start Quiz</button>
+    </div>
+
+
+    <div id="quizScreen" class="box hidden">
+      <h1>Quiz</h1>
+
+     
+      <div class="rings">
+        <div class="ring-box">
+          <div class="ring-wrap">
+            <svg viewBox="0 0 80 80">
+              <circle class="ring-back" cx="40" cy="40" r="34"></circle>
+              <circle class="ring-front" id="questionRing" cx="40" cy="40" r="34"></circle>
+            </svg>
+            <div class="ring-text" id="questionSeconds">20</div>
+          </div>
+          <span>Question</span>
+        </div>
+
+        <div class="ring-box">
+          <div class="ring-wrap">
+            <svg viewBox="0 0 80 80">
+              <circle class="ring-back" cx="40" cy="40" r="34"></circle>
+              <circle class="ring-front" id="totalRing" cx="40" cy="40" r="34"></circle>
+            </svg>
+            <div class="ring-text" id="totalClock">4:00</div>
+          </div>
+          <span>Total</span>
+        </div>
+      </div>
+
+      <p id="questionNumber">Question 1 of 10</p>
+
+      <div class="progress-back">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+      <p id="progressText" class="small">0 of 10 answered</p>
+
+      <p id="topicText" class="topic"></p>
+      <h2 id="questionText"></h2>
+
+      <div id="optionsBox"></div>
+      <p id="message" class="small"></p>
+
+      <button id="prevBtn" class="btn gray">Previous</button>
+      <button id="nextBtn" class="btn">Next</button>
+    </div>
+
+    <div id="resultScreen" class="box hidden">
+      <h1 id="resultTitle">Quiz Complete</h1>
+      <p class="score" id="scoreText"></p>
+      <p>Correct: <b id="correctCount"></b></p>
+      <p>Unanswered: <b id="unansweredCount"></b></p>
+      <p>Time used: <b id="timeUsed"></b></p>
+
+      <button id="reviewBtn" class="btn gray">Review</button>
+      <button id="againBtn" class="btn">Try Again</button>
+
+      <div id="reviewList" class="hidden"></div>
+    </div>
+
+  </div>
+
+  <script src="./js/quiz.js"></script>
+</body>
+</html>
