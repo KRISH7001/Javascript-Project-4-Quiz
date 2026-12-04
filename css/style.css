@@ -1,0 +1,202 @@
+/* ---------- Page (dark green theme) ---------- */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #101a16;
+  color: #eaf3ee;
+  margin: 0;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  width: 100%;
+  max-width: 600px;
+}
+
+/* Card */
+.box {
+  background-color: #18251f;
+  border: 1px solid #2a3d34;
+  border-radius: 14px;
+  padding: 25px;
+  position: relative;
+}
+
+.hidden {
+  display: none;
+}
+
+h1 {
+  margin-top: 0;
+  margin-bottom: 30px;
+}
+
+p {
+  line-height: 1.5;
+}
+
+.small {
+  font-size: 14px;
+  color: #97aca1;
+}
+
+.topic {
+  color: #ff9a5c;
+  font-weight: bold;
+  margin-bottom: 0;
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+  background-color: #ff9a5c;
+  color: #101a16;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 22px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-right: 8px;
+}
+
+.btn.gray {
+  background-color: #25372e;
+  color: #eaf3ee;
+}
+
+.btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* ---------- Progress bar ---------- */
+.progress-back {
+  background-color: #25372e;
+  height: 10px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  background-color: #ff9a5c;
+  height: 100%;
+  width: 0%;
+  transition: width 0.3s;
+}
+
+/* ---------- Answer options ---------- */
+.option {
+  display: block;
+  width: 100%;
+  text-align: left;
+  background-color: #18251f;
+  color: #eaf3ee;
+  border: 2px solid #2a3d34;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.option:hover {
+  border-color: #ff9a5c;
+}
+
+.option.selected {
+  border-color: #ff9a5c;
+  background-color: #25372e;
+}
+
+.option:disabled {
+  cursor: default;
+  opacity: 0.6;
+}
+
+/* ---------- Timer rings ---------- */
+.rings {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  display: flex;
+  gap: 10px;
+}
+
+.ring-box {
+  text-align: center;
+  font-size: 11px;
+  color: #97aca1;
+}
+
+.ring-wrap {
+  position: relative;
+  width: 54px;
+  height: 54px;
+}
+
+.ring-wrap svg {
+  width: 54px;
+  height: 54px;
+  transform: rotate(-90deg);
+}
+
+circle {
+  fill: none;
+  stroke-width: 7;
+}
+
+.ring-back {
+  stroke: #25372e;
+}
+
+.ring-front {
+  stroke: #4cd39a;
+  stroke-dasharray: 213.63;
+  stroke-dashoffset: 0;
+  stroke-linecap: round;
+  transition: stroke-dashoffset 1s linear;
+}
+
+.ring-front.orange { stroke: #e0a21b; }
+.ring-front.red    { stroke: #ff7a90; }
+.ring-front.accent { stroke: #ff9a5c; }
+
+.ring-text {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 54px;
+  height: 54px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+/* ---------- Result screen ---------- */
+.score {
+  font-size: 48px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.review-item {
+  border-left: 4px solid #2a3d34;
+  padding: 6px 12px;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.review-item.right { border-left-color: #4cd39a; }
+.review-item.wrong { border-left-color: #ff7a90; }
+
+.review-item small {
+  display: block;
+  color: #97aca1;
+}
+
+#reviewList {
+  margin-top: 20px;
+}
